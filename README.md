@@ -13,7 +13,7 @@
 
 <br />
 
-[Arquitetura](./ARCHITECTURE_PLAN.md) · [Licença MIT](./LICENSE) · [Portfólio](https://dev-hikari.vercel.app)
+[Arquitetura](./ARCHITECTURE_PLAN.md) · [Licença MIT](./LICENSE) · [Portfólio](https://hikarilab.cv)
 
 </div>
 
@@ -101,6 +101,6 @@ flutter run -d linux
 
 ## Autor & Licença
 
-Desenvolvido por **Kauã Oliveira** (`@hikarilucky79`) · [Portfólio](https://dev-hikari.vercel.app) · [GitHub](https://github.com/hikarilucky79)
+Desenvolvido por **Kauã Oliveira** (`@hikarilucky79`) · [Portfólio](https://hikarilab.cv) · [GitHub](https://github.com/hikarilucky79)
 
 Distribuído sob a licença **MIT** — consulte [LICENSE](./LICENSE).
